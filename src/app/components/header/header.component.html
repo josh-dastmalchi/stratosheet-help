@@ -1,0 +1,27 @@
+<mat-toolbar color="primary" role="navigation">
+  <div class="inline sm:hidden">
+    <button mat-icon-button [mat-menu-trigger-for]="mainMenu">
+      <mat-icon>menu</mat-icon>
+    </button>
+  </div>
+
+  <a routerLink="" class="mr-4">
+    <img src="/assets/grackle.svg" class="logo" alt="Gracklesoft Logo" />
+  </a>
+  <div class="hidden sm:inline">
+    <a mat-button routerLink="docs">Documentation</a>
+  </div>
+  <div class="flex-auto"></div>
+
+  <a mat-button [href]="publicUrl" target="_blank">
+    <mat-icon>open_in_new</mat-icon>
+    Stratosheet
+  </a>
+</mat-toolbar>
+
+<mat-menu #mainMenu="matMenu">
+  <a mat-menu-item routerLink="docs">
+    <mat-icon>description</mat-icon>
+    Documentation
+  </a>
+</mat-menu>
